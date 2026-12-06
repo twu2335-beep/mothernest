@@ -24,14 +24,25 @@ The build is **3.13 GB**, which exceeds GitHub's 2 GB per-asset limit, so it is 
 
 ### Extract
 
-You do **not** need to merge the volumes manually.
+#### Option A — no installation (easiest)
+
+Windows cannot open split `.7z.001` archives on its own, so a helper is provided:
+
+1. From the **same release page**, download `MotherNest-unzip-helper.zip` (2.4 MB)
+2. Extract it into the folder that contains the three volumes (Windows opens `.zip` natively)
+3. Double-click **`EXTRACT.bat`**
+
+The helper bundles a portable 7-Zip engine — nothing is installed, no admin rights needed. It unpacks the volumes into `MotherNest_v1.2\` and then offers to launch the game.
+
+#### Option B — install 7-Zip
 
 1. Install [7-Zip](https://www.7-zip.org/) (free)
-2. Put all three files in one folder
+2. Put all three volumes in one folder
 3. Right-click `MotherNest_v1.2.7z.001` → `7-Zip` → `Extract to MotherNest_v1.2\`
-4. 7-Zip reads `.002` and `.003` automatically
 
-Always start from `.001`. If extraction fails, the usual causes are that 7-Zip is not installed, or the three files are not in the same folder.
+7-Zip reads `.002` and `.003` automatically. Always start from `.001`.
+
+> Common failure: only one or two volumes downloaded, or the volumes are not in the same folder.
 
 ### Run
 
@@ -85,14 +96,25 @@ This repository distributes build artifacts only. The Unreal Engine source proje
 
 ### 解压
 
-不需要手动合并分卷。
+#### 方式一：免安装（最省事）
+
+Windows 自带的解压**打不开** `.7z.001` 这种分卷，所以提供了一个小工具：
+
+1. 在**同一个发布页面**下载 `MotherNest-unzip-helper.zip`（2.4 MB）
+2. 把它解压到【三个分卷所在的同一个文件夹】（`.zip` Windows 能直接打开）
+3. 双击 **`EXTRACT.bat`**
+
+工具里自带便携版 7-Zip 引擎，**不安装任何软件、不需要管理员权限**。它会自动把三个分卷解压到 `MotherNest_v1.2\`，然后提示你启动游戏。
+
+#### 方式二：安装 7-Zip
 
 1. 安装 [7-Zip](https://www.7-zip.org/)（免费）
-2. 三个文件放同一目录
+2. 三个分卷放同一目录
 3. 右键点击 `MotherNest_v1.2.7z.001` → `7-Zip` → `解压到 MotherNest_v1.2\`
-4. 7-Zip 会自动读取 `.002`、`.003`
 
-一定要从 `.001` 开始解压。如果提示解压失败，通常是没有装 7-Zip，或者三个文件没有放在同一个文件夹。
+7-Zip 会自动读取 `.002`、`.003`，记得一定要从 `.001` 开始。
+
+> 最常见的失败原因：只下载了一两个分卷，或者分卷没有放在同一个文件夹。
 
 ### 运行
 
